@@ -12,23 +12,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@joltdesign/scripts@npm:^2.7.1":
-  version: 2.7.1
-  resolution: "@joltdesign/scripts@npm:2.7.1"
+"@joltdesign/scripts@npm:^2.7.2":
+  version: 2.7.2
+  resolution: "@joltdesign/scripts@npm:2.7.2"
   dependencies:
     ansis: "npm:^4.5.0"
     change-case: "npm:^5.4.4"
     clipanion: "npm:^4.0.0-rc.4"
     dotenv: "npm:^18.0.10"
     execa: "npm:^10.2.1"
-    object-resolve-path: "npm:^1.1.1"
+    object-resolve-path: "npm:^1.2.0"
     typanion: "npm:^3.14.0"
     which: "npm:^7.0.0"
     yaml: "npm:^2.9.1"
     zod: "npm:^4.6.7"
   bin:
     jolt: ./bin/jolt.js
-  checksum: 10c0/a8b8ca6bb67f5085e16a95039bd2ebae0e3f86de32989b4f10aecea419739512b5384e0ef3fd662c9104dc568eed0a9f44922ea713dd54048c4f1b44dc4bd6fc
+  checksum: 10c0/a09cb1fbb3d0453cde42f9bf8213200993215254a8949aea718bfc954a58268bd7769616182e5757ace6f3409091e3ba70481e36fdc5c306258f3bcc880905a9
   languageName: node
   linkType: hard
 
@@ -36,7 +36,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@joltdesign/wp-cron@workspace:."
   dependencies:
-    "@joltdesign/scripts": "npm:^2.7.1"
+    "@joltdesign/scripts": "npm:^2.7.2"
     cross-env: "npm:^10.1.0"
     npm-run-all2: "npm:^9.1.0"
   languageName: unknown
@@ -246,10 +246,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"object-resolve-path@npm:^1.1.1":
-  version: 1.1.1
-  resolution: "object-resolve-path@npm:1.1.1"
-  checksum: 10c0/dba6e88fe4e3919b5638e39a07dde47d85b85e95d567bc6d99122c6c51eb454658de83ade3eab30c7a15a885c7861860fc691ec7c240f2ffb353542dfd4019ea
+"object-resolve-path@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "object-resolve-path@npm:1.2.0"
+  checksum: 10c0/870587e3bf65331487b00a0d617ee89c6b5a1d944a56e4d16dfe0aa21541ca6c3e5b442c0a212a811261f9146873830ba168edce5dd0e6f348770b2e91ffd19f
   languageName: node
   linkType: hard
 
